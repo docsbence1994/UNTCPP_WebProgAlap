@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/images/logo.png" type="image/x-icon" />
+    <title>GameForeSight - Feedback</title>
+    <link rel="stylesheet" href="feedback.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="backToBrowse" class="logo-container">
+      <img src="/images/logo.png" alt="GameForeSight" class="logo" />
+    </div>
+
+    <div class="feedback-title">
+      <h1 class="lines">Feedback</h1>
+      <h2>
+        Üdv a Feedbacken, kérlek töltsd ki az űrlapot, hogy elemezni tudjam a
+        hibát
+      </h2>
+    </div>
+
+    <div class="container">
+      <form id="feedbackForm">
+        <label for="type">Feedback típusa:</label>
+        <select id="type" name="type" maxlength="255" required>
+          <option value="" disabled selected>Válassz...</option>
+          <option value="Bug">Bug</option>
+          <option value="Error">Error</option>
+          <option value="Ervénytelen">Érvénytelen</option>
+          <option value="Javaslat">Javaslat</option>
+        </select>
+
+        <label for="where">Hol fordult elő a probléma:</label>
+        <input type="text" id="where" name="where" required />
+
+        <label for="content">Írd le pár sorban, hogy mi okozza a hibát</label>
+        <textarea id="content" name="content" rows="8" required></textarea>
+
+        <button type="submit">Küldés</button>
+      </form>
+    </div>
+
+    <script src="feedback.js"></script>
+    <script src="toBrowse.js"></script>
+  </body>
+</html>
