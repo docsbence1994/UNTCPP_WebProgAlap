@@ -1,5 +1,5 @@
 body {
-  background-image: url("/images/feedback_background.jpg");
+  background-image: url("/images/feedback_background.png");
   background-size: cover;
 }
 
@@ -73,15 +73,9 @@ form button:hover {
   margin-top: 60px;
 }
 
-.logo-container {
-  position: absolute;
-  top: 20px;
-  left: 20px;
-  z-index: 10;
-}
-
 .logo {
-  width: 200px;
+  margin-top: 25px;
+  width: 300px;
   height: auto;
   cursor: pointer;
 }
@@ -92,4 +86,8 @@ form button:hover {
   display: inline-block;
   padding: 4px 0;
   margin: 20px 0;
+}
+
+.logo-box {
+  text-align: center;
 }

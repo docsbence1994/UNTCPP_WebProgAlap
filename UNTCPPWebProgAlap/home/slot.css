@@ -1,0 +1,35 @@
+.slot-machine {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slot-window {
+  width: 350px;
+  height: 80px;
+  overflow: hidden;
+  border: 3px solid gold;
+  border-radius: 10px;
+  background: #151515;
+}
+
+.slot-reel {
+  display: flex;
+  flex-direction: column;
+}
+
+.slot-item {
+  height: 80px;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+}
+
+.slot-elements {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}

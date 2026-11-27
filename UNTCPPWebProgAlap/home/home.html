@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="slot.css" />
+    <link rel="stylesheet" href="footer.css" />
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>GameForeSight - Fő oldal</title>
+  </head>
+  <body>
+    <header><h1>GameForeSight</h1></header>
+
+    <main>
+      <div class="left-sidebar">
+        <input type="text" id="game-input" placeholder="Játék neve..." />
+        <div>
+          <h3>Lista:</h3>
+          <div class="slot-elements"></div>
+        </div>
+      </div>
+
+      <div class="middle-content">
+        <div>
+          <p class="middle-description">
+            Ha nem tudod mivel akarsz játszani, akkor itt és most segítek neked,
+            csak pörgesd meg a kereket, és véletlen szerűen választ neked egy
+            játékot a <i>Pörgető</i> a listádból.
+          </p>
+        </div>
+        <div class="slot-machine">
+          <div class="slot-window">
+            <div class="slot-reel"></div>
+          </div>
+        </div>
+
+        <button id="spin-button">Pörgetés</button>
+      </div>
+
+      <div class="right-sidebar">
+        <div class="right-sidebar-title">Eredmények:</div>
+        <div class="right-sidebar-logs"></div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="/about/about.html">Rólam</a>
+      <a href="/feedback/feedback.html">Feedback</a>
+    </footer>
+
+    <script src="slotMachine.js"></script>
+    <script src="gameList.js"></script>
+  </body>
+</html>

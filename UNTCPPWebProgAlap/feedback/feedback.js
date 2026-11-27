@@ -11,14 +11,11 @@ document.getElementById("feedbackForm").onsubmit = async function (event) {
         content: content
     });
 
-    var token = localStorage.getItem('jwtToken');
-
     try {
         let response = await fetch('http://localhost:8080/feedback/send', {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json',
-                'Authorization': token
+                'Content-Type': 'feedback'
             },
             body: body
         });
@@ -35,6 +32,6 @@ document.getElementById("feedbackForm").onsubmit = async function (event) {
         alert('Feedback sikeresen el lett küldve!');
         
     } catch (error) {
-        alert('Hiba történt: ' + error.message);
+        alert('Hiba történt küldés közben: ' + error.message);
     }
 };

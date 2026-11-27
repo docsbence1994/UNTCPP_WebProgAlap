@@ -73,3 +73,10 @@ body {
   margin-bottom: 80px;
   font-family: "Press Start 2P", system-ui;
 }
+
+.logo {
+  margin-top: 25px;
+  width: 300px;
+  height: auto;
+  cursor: pointer;
+}
