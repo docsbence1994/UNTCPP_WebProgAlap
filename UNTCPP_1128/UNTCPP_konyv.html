@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON megvalósítása - JavaScript</title>
+</head>
+<body>
+    <h1>JSON megvalósítása - JavaScript</h1>
+    <h2>Könyvek listája</h2>
+    <ul id="konyv-lista"></ul>
+
+    <script>
+        const adat = {
+            "konyvek": {
+                "konyv": [
+                    {
+                        "iro": "Nyékyné Dr. Gaizler Judit",
+                        "cim": "Java 2 I-II. - Útikalauz programozóknak 5.0",
+                        "kiadas_eve": 2009
+                    },
+                    {
+                        "iro": "Reiter István",
+                        "cim": "C# programozás lépésről lépésre",
+                        "kiadas_eve": 2018
+                    }
+                ]
+            }
+        };
+
+        const lista = document.getElementById("konyv-lista");
+        const konyvekTomb = adat.konyvek.konyv;
+
+        for (let i = 0; i < konyvekTomb.length; i++) {
+            const konyv = konyvekTomb[i];
+            const li = document.createElement("li");
+            li.innerHTML = `<strong>Szerző:</strong> ${konyv.iro} <strong>Cím:</strong> ${konyv.cim} <strong>Kiadás éve:</strong> ${konyv.kiadas_eve}`;
+            lista.appendChild(li);
+        }
+    </script>
+</body>
+</html>

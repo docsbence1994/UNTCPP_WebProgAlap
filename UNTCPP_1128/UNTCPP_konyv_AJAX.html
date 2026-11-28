@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Könyvek listája</title>
+</head>
+<body>
+    <ul id="konyv-adat"></ul>
+
+    <script>
+        fetch("UNTCPP_konyv.json")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP hiba: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(adat => {
+                const lista = document.getElementById("konyv-adat");
+            
+                for (const konyv of adat.konyvek.konyv) {
+                    const li = document.createElement("li");
+                    li.textContent = `${konyv.iro}: ${konyv.cim}, ${konyv.kiadas_eve}.`;
+                    lista.appendChild(li);
+                }
+            })
+            .catch(hiba => console.error("Hiba a JSON betöltésekor:", hiba));
+    </script>
+</body>
+</html>

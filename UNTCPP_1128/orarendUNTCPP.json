@@ -1,0 +1,39 @@
+{
+  "UNTCPP_orarend": {
+    "ora": [
+        {
+            "targy": "Webprogramozás alapjai",
+            "idopont": {
+                "nap": "Szombat",
+                "tol": "09:30",
+                "ig": "12:55"
+            },
+            "helyszin": "Inf/124",
+            "oktato": "Dr. Bednarik László",
+            "szak": "PTI Bsc"
+        },
+        {
+            "targy": "SZámítógép Architektúra",
+            "idopont": {
+                "nap": "Szombat",
+                "tol": "09:30",
+                "ig": "12:55"
+            },
+            "helyszin": "Inf/124",
+            "oktato": "Dr. Bednarik László",
+            "szak": "PTI Bsc"
+        },
+        {
+            "targy": "Diszkrétmatematika és lineáris algebra",
+            "idopont": {
+                "nap": "Szombat",
+                "tol": "09:30",
+                "ig": "12:55"
+            },
+            "helyszin": "Inf/124",
+            "oktato": "Dr. Földvári",
+            "szak": "PTI Bsc"
+        }
+    ]
+  }
+}

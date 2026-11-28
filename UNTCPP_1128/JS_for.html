@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For ciklus</title>
+</head>
+<body>
+    <h2>Számok 1-től 10-ig</h2>
+    <p id="eredmeny"></p>
+
+    <script>
+        let szamok = [];
+
+        for (let i = 1; i <= 10; i++) {
+            szamok.push(i);
+            console.log(i);
+        }
+
+        document.getElementById("eredmeny").textContent = szamok.join(", ");
+    </script>
+</body>
+</html>

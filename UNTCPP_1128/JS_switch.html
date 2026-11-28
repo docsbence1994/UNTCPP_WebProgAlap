@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch feltétel</title>
+</head>
+<body>
+    <h1>Osztályzat értékelése</h1>
+
+    <label for="jegy">Adj meg egy osztályzatot:</label>
+    <input type="number" id="jegy" min="1" max="5">
+
+    <button onclick="ertekeles()">Értékelés</button>
+
+    <p id="eredmeny"></p>
+
+    <script>
+        function ertekeles() {
+            const jegy = Number(document.getElementById("jegy").value);
+            let szovegesJegy;
+
+            switch (jegy) {
+                case 1:
+                    szovegesJegy = "elégtelen";
+                    break;
+                case 2:
+                    szovegesJegy = "elégséges";
+                    break;
+                case 3:
+                    szovegesJegy = "közepes";
+                    break;
+                case 4:
+                    szovegesJegy = "jó";
+                    break;
+                case 5:
+                    szovegesJegy = "jeles";
+                    break;
+                default:
+                    szovegesJegy = "érvénytelen osztályzat";
+            }
+
+            document.getElementById("eredmeny").textContent = szovegesJegy;
+            console.log(szovegesJegy);
+        }
+    </script>
+</body>
+</html>

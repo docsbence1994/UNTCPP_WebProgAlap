@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videó lejátszása_UNTCPP</title>
+
+    <style>
+        .grid{
+            amrgin-top: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 2.5fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            gap: 1rem;
+            width: 40rem;
+        }
+        
+        footer {
+            border-top: 4px solid gray;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            width: 37.5rem;
+            text-align: right;
+        }
+
+        video {
+            width: 800px;
+            border-radius: 6px;
+            display: block;
+            margin: 0 auto 20px auto;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Videó lejátszása_UNTCPP</h1>
+    </header>
+
+        <section>
+            <video src="UNTCPP_video.mp4" type="video/mp4" id="video" autoplay="false" controls width="600"></video>
+                <div class="grid">
+                    <button id="start">Indítás</button>
+                    <button id="stop">Leállítás</button>
+                </div>
+                <div>
+                    <button id="startstop">Indítás\Leállítás</button>
+                </div>
+                <div>
+                    <button id="mute">Néma</button>
+                    <button id="quite">Halk</button>
+                    <button id="load">Hangos</button>
+                </div>
+                <div>
+                    <button id="veryslow">Nagyon lassú</button>
+                    <button id="slow">Lassú</button>
+                    <button id="normal">Normál</button>
+                    <button id="fast">Gyors</button>
+                    <button id="very fast">Nagyon Gyors</button>
+                </div>
+                <div>
+                    <button id="small">Kicsi</button>
+                    <button id="normalsize">Normál</button>
+                    <button id="big">Nagy</button>
+                </div>
+                <div>
+                    <button id="hasitended">Bef</button>
+                    <button id="length">Videó hoszsa</button>
+                    <button id="currently">Jel</button>
+                </div>
+        </section>
+
+
+    <footer>
+        Forrás: <a href="https://www.w3schools.com/html/html5_video.asp">https://www.w3schools.com/html/html5_video.asp</a>
+    </footer>
+
+    <script>
+        let btnClick = (id, onclick) => document.getElementById(id).addEventListener("click", onclick);
+            
+        const video = document.querySelector("video");
+            
+        btnClick("start", () => video.play());
+        btnClick("stop", () => video.pause());
+        btnClick("startstop", () => video.paused ? video.play() : video.pause());
+            
+        btnClick("mute", () => video.volume = 0);
+        btnClick("quite", () => video.volume = 0.5);
+        btnClick("load", () => video.volume = 1);
+            
+        btnClick("veryslow", () => video.playbackRate = 0.5);
+        btnClick("slow", () => video.playbackRate = 0.75);
+        btnClick("normal", () => video.playbackRate = 1);
+        btnClick("fast", () => video.playbackRate = 1.25);
+        btnClick("very fast", () => video.playbackRate = 1.5);
+            
+        btnClick("small", () => video.style.width = "400px");
+        btnClick("normalsize", () => video.style.width = "600px");
+        btnClick("big", () => video.style.width = "800px");
+            
+        btnClick("hasitended", () => alert(video.ended));
+        btnClick("length", () => alert(video.duration));
+        btnClick("currently", () => alert(video.currentTime));
+    </script>
+</body>
+</html>
